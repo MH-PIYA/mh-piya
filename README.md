@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=900&color=FF79C6&center=true&vCenter=true&width=760&height=60&lines=Hi%2C+I%27m+Mushfika+Hossain+%7C+CSE+Student+%26+Developer;Machine+Learning+%E2%80%A2+Deep+Learning+%E2%80%A2+App+Dev;Building+Interactive+Apps%2C+Games+%26+AI+Tools" alt="Hi, I'm Mushfika Hossain. CSE Student and Developer. Machine Learning, Deep Learning, App Dev. Building Interactive Apps, Games and AI Tools." />
+<a href="https://github.com/mh-piya"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=900&color=FF79C6&center=true&vCenter=true&width=760&height=60&lines=Hi%2C+I%27m+Mushfika+Hossain+%7C+CSE+Student+%26+Developer;Machine+Learning+%E2%80%A2+Deep+Learning+%E2%80%A2+App+Dev;Building+Interactive+Apps%2C+Games+%26+AI+Tools" alt="Hi, I'm Mushfika Hossain. CSE Student and Developer. Machine Learning, Deep Learning, App Dev. Building Interactive Apps, Games and AI Tools." /></a>
 
 Computer Science & Engineering student at North South University, working on machine learning, deep learning, and application development.
 
@@ -9,8 +9,8 @@ Computer Science & Engineering student at North South University, working on mac
 
 ## Technical Stack
 
-<img src="https://skillicons.dev/icons?i=java,py,js,html,css,dart,flutter,androidstudio&theme=dark" alt="Java, Python, JavaScript, HTML, CSS, Dart, Flutter, Android Studio" />
+<a href="#technical-stack"><img src="https://skillicons.dev/icons?i=java,py,js,html,css,dart,flutter,androidstudio&theme=dark" alt="Java, Python, JavaScript, HTML, CSS, Dart, Flutter, Android Studio" /></a>
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,mysql,mongodb,figma,github,vscode&theme=dark" alt="PyTorch, TensorFlow, MySQL, MongoDB, Figma, GitHub, VS Code" />
+<a href="#technical-stack"><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,mysql,mongodb,figma,github,vscode&theme=dark" alt="PyTorch, TensorFlow, MySQL, MongoDB, Figma, GitHub, VS Code" /></a>
 
 </div>
