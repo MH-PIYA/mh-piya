@@ -11,7 +11,7 @@ Computer Science & Engineering student at North South University, working on mac
 
 <img src="https://skillicons.dev/icons?i=java,py,js,html,css,dart,flutter,androidstudio&theme=dark" alt="Java, Python, JavaScript, HTML, CSS, Dart, Flutter, Android Studio" />
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,mysql,mongodb,figma,git,github,vscode&theme=dark" alt="PyTorch, TensorFlow, MySQL, MongoDB, Figma, Git, GitHub, VS Code" />
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,mysql,mongodb,figma,git,github,vscode&theme=dark" alt="PyTorch, TensorFlow, MySQL, MongoDB, Figma, GitHub, VS Code" />
 
 ## GitHub Activity
 
