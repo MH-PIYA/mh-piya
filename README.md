@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=900&color=FF79C6&center=true&vCenter=true&width=640&height=60&lines=Hi%2C+I%27m+Piya+%7C+CSE+Student+%26+Developer;Machine+Learning+%E2%80%A2+Deep+Learning+%E2%80%A2+App+Dev;Building+Interactive+Apps%2C+Games+%26+AI+Tools" alt="Hi, I'm Piya. CSE Student and Developer. Machine Learning, Deep Learning, App Dev. Building Interactive Apps, Games and AI Tools." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=900&color=FF79C6&center=true&vCenter=true&width=640&height=60&lines=Hi%2C+I%27m+Piya+%7C+CSE+Student+%26+Developer;Machine+Learning+%E2%80%A2+Deep+Learning+%E2%80%A2+App+Dev;Building+Interactive+Apps%2C+Games+%26+AI+Tools" alt="Hi, I'm Mushfika Hossain. CSE Student and Developer. Machine Learning, Deep Learning, App Dev. Building Interactive Apps, Games and AI Tools." />
 
-Computer Science & Engineering student working on machine learning, deep learning, and application development.
+Computer Science & Engineering student at North South University, working on machine learning, deep learning, and application development.
 
-<a href="https://mh-piya.github.io/buffer-overflow/"><img src="https://img.shields.io/badge/Live_Game-Buffer_Overflow-FF79C6?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=1E1E2E" alt="Live Game: Buffer Overflow" /></a>
+<a href="https://www.northsouth.edu/"><img src="https://img.shields.io/badge/CSE-North_South_University-FF79C6?style=for-the-badge&labelColor=1E1E2E" alt="CSE, North South University" /></a>
 <a href="https://github.com/mh-piya"><img src="https://img.shields.io/badge/GitHub-mh--piya-BD93F9?style=for-the-badge&logo=github&logoColor=white&labelColor=1E1E2E" alt="GitHub: mh-piya" /></a>
 
 ## Technical Stack
@@ -12,13 +12,6 @@ Computer Science & Engineering student working on machine learning, deep learnin
 <img src="https://skillicons.dev/icons?i=java,py,js,html,css,dart,flutter,androidstudio&theme=dark" alt="Java, Python, JavaScript, HTML, CSS, Dart, Flutter, Android Studio" />
 
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,mysql,mongodb,figma,git,github,vscode&theme=dark" alt="PyTorch, TensorFlow, MySQL, MongoDB, Figma, Git, GitHub, VS Code" />
-
-## Featured Engineering Work
-
-| Project | Description | Focus | Links |
-| :--- | :--- | :--- | :--- |
-| **Buffer Overflow** | Arcade-survival browser game with an auto-play bot, post-run damage analysis, and JSON export | JavaScript, HTML5 Canvas, CSS3 | [Play](https://mh-piya.github.io/buffer-overflow/) / [Source](https://github.com/mh-piya/buffer-overflow) |
-| **Silent Siren** | In development | Edge AI, Audio Signal Processing | Coming Soon |
 
 ## GitHub Activity
 
