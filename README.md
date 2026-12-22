@@ -9,8 +9,28 @@ Computer Science & Engineering student at North South University, working on mac
 
 ## Technical Stack
 
-<a href="#technical-stack"><img src="https://skillicons.dev/icons?i=java,py,js,html,css,dart,flutter,androidstudio&theme=dark" alt="Java, Python, JavaScript, HTML, CSS, Dart, Flutter, Android Studio" /></a>
-
-<a href="#technical-stack"><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,mysql,mongodb,figma,github,vscode&theme=dark" alt="PyTorch, TensorFlow, MySQL, MongoDB, Figma, GitHub, VS Code" /></a>
+<table>
+  <tr>
+    <td align="center" width="110"><a href="#technical-stack"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="48" height="48" alt="Java" /></a><br />Java</td>
+    <td align="center" width="110"><a href="#technical-stack"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="48" height="48" alt="Python" /></a><br />Python</td>
+    <td align="center" width="110"><a href="#technical-stack"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="JavaScript" /></a><br />JavaScript</td>
+    <td align="center" width="110"><a href="#technical-stack"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" height="48" alt="HTML" /></a><br />HTML</td>
+    <td align="center" width="110"><a href="#technical-stack"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" height="48" alt="CSS" /></a><br />CSS</td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><a href="#technical-stack"><img src="https://skillicons.dev/icons?i=dart&theme=dark" width="48" height="48" alt="Dart" /></a><br />Dart</td>
+    <td align="center" width="110"><a href="#technical-stack"><img src="https://skillicons.dev/icons?i=flutter&theme=dark" width="48" height="48" alt="Flutter" /></a><br />Flutter</td>
+    <td align="center" width="110"><a href="#technical-stack"><img src="https://skillicons.dev/icons?i=androidstudio&theme=dark" width="48" height="48" alt="Android Studio" /></a><br />Android Studio</td>
+    <td align="center" width="110"><a href="#technical-stack"><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" width="48" height="48" alt="PyTorch" /></a><br />PyTorch</td>
+    <td align="center" width="110"><a href="#technical-stack"><img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" width="48" height="48" alt="TensorFlow" /></a><br />TensorFlow</td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><a href="#technical-stack"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="48" height="48" alt="MySQL" /></a><br />MySQL</td>
+    <td align="center" width="110"><a href="#technical-stack"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="48" height="48" alt="MongoDB" /></a><br />MongoDB</td>
+    <td align="center" width="110"><a href="#technical-stack"><img src="https://skillicons.dev/icons?i=figma&theme=dark" width="48" height="48" alt="Figma" /></a><br />Figma</td>
+    <td align="center" width="110"><a href="#technical-stack"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="GitHub" /></a><br />GitHub</td>
+    <td align="center" width="110"><a href="#technical-stack"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" height="48" alt="VS Code" /></a><br />VS Code</td>
+  </tr>
+</table>
 
 </div>
