@@ -1,14 +1,11 @@
 <div align="center">
 
-  <!-- Pastel Pink & Lavender Typing Header -->
-  <img src="https://demolab.com" alt="Typing SVG" />
+  <img src="https://demolab.com" alt="Typing Header" />
 
-  <!-- Custom Pink Contribution Snake -->
   <img src="https://githubusercontent.com" alt="Pink Contribution Snake" />
 
   <br/>
 
-  <!-- Rose & Lavender Social Badges -->
   <a href="https://github.io">
     <img src="https://shields.io" alt="Live Demo" />
   </a>
@@ -20,11 +17,9 @@
 
   ### 🌸 CSE Core & Tech Stack
 
-  <!-- Row 1: Languages & Mobile -->
-  <img src="https://skillicons.dev" alt="Languages and Mobile Stack" />
+  <img src="https://skillicons.dev" alt="Languages and Mobile" />
   <br/>
-  <!-- Row 2: AI/ML, Databases & UI/UX -->
-  <img src="https://skillicons.dev" alt="AI Databases and Design Stack" />
+  <img src="https://skillicons.dev" alt="AI Databases and Design" />
 
   <br/><br/>
 
@@ -37,7 +32,6 @@
 
   <br/>
 
-  <!-- Dracula / Pink-Toned GitHub Stats -->
   <img height="165" src="https://vercel.app" alt="GitHub Stats" />
   <img height="165" src="https://vercel.app" alt="Top Languages" />
 
